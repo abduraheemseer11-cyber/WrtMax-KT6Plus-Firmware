@@ -1,6 +1,6 @@
 #!/bin/sh
 set -eu
-ROOT="$(CDPATH= cd -- "$(dirname -- "$0")/.." && pwd)"
+ROOT="$(CDPATH='' cd -- "$(dirname -- "$0")/.." && pwd)"
 for f in "$ROOT"/scripts/*.sh; do sh -n "$f"; done
 "$ROOT/scripts/verify-config.sh"
 "$ROOT/scripts/validate-packages.sh"

@@ -1,6 +1,6 @@
 #!/bin/sh
 set -eu
-ROOT="$(CDPATH= cd -- "$(dirname -- "$0")/.." && pwd)"
+ROOT="$(CDPATH='' cd -- "$(dirname -- "$0")/.." && pwd)"
 "$ROOT/scripts/verify-hardware.sh"
 "$ROOT/scripts/verify-config.sh"
 "$ROOT/scripts/prepare.sh"
