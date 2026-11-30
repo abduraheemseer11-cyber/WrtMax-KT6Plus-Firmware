@@ -1,0 +1,15 @@
+{
+  "admin": {
+    "action": {
+      "type": "view",
+      "path": "wrtmax/cpu"
+    },
+    "depends": {
+      "acl": [
+        "luci-base"
+      ]
+    },
+    "title": "WrtMax CPU Monitor",
+    "order": 10
+  }
+}

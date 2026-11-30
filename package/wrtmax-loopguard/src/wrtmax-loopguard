@@ -1,0 +1,8 @@
+#!/bin/sh
+set -eu
+# Reports bridge STP state; never disables ports automatically.
+for b in /sys/class/net/br-*; do
+  [ -e "$b/bridge/stp_state" ] || continue
+  printf '%s stp=%s
+' "${b##*/}" "$(cat "$b/bridge/stp_state")"
+done

@@ -1,0 +1,15 @@
+{
+  "admin": {
+    "action": {
+      "type": "view",
+      "path": "wrtmax/quicksetup"
+    },
+    "depends": {
+      "acl": [
+        "luci-base"
+      ]
+    },
+    "title": "WrtMax Quick Setup",
+    "order": 10
+  }
+}

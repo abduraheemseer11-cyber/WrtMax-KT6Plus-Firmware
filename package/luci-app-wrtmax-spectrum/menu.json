@@ -1,0 +1,15 @@
+{
+  "admin": {
+    "action": {
+      "type": "view",
+      "path": "wrtmax/spectrum"
+    },
+    "depends": {
+      "acl": [
+        "luci-base"
+      ]
+    },
+    "title": "WrtMax Wireless Survey",
+    "order": 10
+  }
+}

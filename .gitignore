@@ -1,0 +1,9 @@
+/openwrt/
+/bin/
+/build_dir/
+/staging_dir/
+/tmp/
+*.log
+*.img
+*.bin
+*.sha256

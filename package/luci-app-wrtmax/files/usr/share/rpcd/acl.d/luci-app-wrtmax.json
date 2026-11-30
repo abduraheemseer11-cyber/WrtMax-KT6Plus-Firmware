@@ -1,0 +1,1 @@
+{"luci-app-wrtmax":{"description":"WrtMax read-only system status","read":{"ubus":{"system":["info","board"],"network.interface":["dump"]},"file":["/proc/meminfo","/proc/uptime","/proc/loadavg","/sys/class/net/*/statistics/*"]}}}

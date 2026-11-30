@@ -1,0 +1,15 @@
+{
+  "admin": {
+    "action": {
+      "type": "view",
+      "path": "wrtmax/appcenter"
+    },
+    "depends": {
+      "acl": [
+        "luci-base"
+      ]
+    },
+    "title": "WrtMax App Center",
+    "order": 10
+  }
+}

@@ -1,0 +1,3 @@
+#!/bin/sh
+set -eu
+printf '{"hostname":"%s","uptime":%s,"load":"%s"}\n' "$(hostname)" "$(cut -d. -f1 /proc/uptime)" "$(awk '{print $1","$2","$3}' /proc/loadavg)"

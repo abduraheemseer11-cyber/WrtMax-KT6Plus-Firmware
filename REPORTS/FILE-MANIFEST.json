@@ -1,0 +1,312 @@
+[
+  {
+    "path": ".github/workflows/build.yml",
+    "sha256": "dbf652fabdf5121e5f865fdb844a3e4352b7a842a82d17f93d938c9b1af1edd6",
+    "bytes": 857
+  },
+  {
+    "path": ".github/workflows/validate.yml",
+    "sha256": "3b5399c4eddcbeeba12cc854d9ff2e5d5442029cebd1f72d7b30af3d60816cb5",
+    "bytes": 624
+  },
+  {
+    "path": ".gitignore",
+    "sha256": "ff32dbe434ee7265c125643910161574cfa7f3813b3d9a389b44c01b6c736d36",
+    "bytes": 75
+  },
+  {
+    "path": "LICENSE",
+    "sha256": "65b8fc7d847de8441f127baae90fa27da798ed6b0fa45a25c5aaa5d223da17d5",
+    "bytes": 167
+  },
+  {
+    "path": "README.md",
+    "sha256": "3af0027370bc6452a3170801f374628bc18bb3ab95bb669b39f783344872129e",
+    "bytes": 3505
+  },
+  {
+    "path": "REPORTS/FILE-MANIFEST.json",
+    "sha256": "95cd791452a622e86a3d1113ac043d29df9a0c882b76acdec0b0279ae8c1f06a",
+    "bytes": 9883
+  },
+  {
+    "path": "REPORTS/HARDWARE-COMPATIBILITY.md",
+    "sha256": "17aea3c86ed7ded785ff4e727e43e3270387221308a338c8d479ee75dd81b8a6",
+    "bytes": 712
+  },
+  {
+    "path": "REPORTS/VALIDATION.md",
+    "sha256": "62fc3590717925160a126794e21d29278d279ae1894b6abc4360d6b65d66343d",
+    "bytes": 599
+  },
+  {
+    "path": "assets/icons/wifi.svg",
+    "sha256": "c8cc4aab558922fb1af49612c57597201657bb8ac6cc0fc036979ae0266802d2",
+    "bytes": 201
+  },
+  {
+    "path": "assets/wrtmax-logo.png",
+    "sha256": "c9c0280a5ec671df67aec5e6efe42ffa8f95dc126ecab8245d734a19a91e66fc",
+    "bytes": 726583
+  },
+  {
+    "path": "config/.config",
+    "sha256": "afb26b239651e49662b88ebaae4e6aa2122f564a83de8c8bcc6a1171905ff1d6",
+    "bytes": 810
+  },
+  {
+    "path": "config/device.env.example",
+    "sha256": "5b7ef2964d986d1b9eb5c0e110bcd0b17b6cf6ee48daa63d8fd129ff27d9c035",
+    "bytes": 161
+  },
+  {
+    "path": "config/dhcp",
+    "sha256": "a9c8ec9a67a2ee3f68b68e7b2868c5ec70b06cb818acd92d85c3dbb06cee17be",
+    "bytes": 211
+  },
+  {
+    "path": "config/firewall",
+    "sha256": "1536c049abfcbadd9a0a544e4fbea4ca1b8448e69e9f7fb562e2aaecfc8f67d9",
+    "bytes": 145
+  },
+  {
+    "path": "config/network",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  {
+    "path": "config/system",
+    "sha256": "1aeede6d1427a61ef18fdb3023f616cb7283535ae3184a6df6d24a9cd28aaa07",
+    "bytes": 82
+  },
+  {
+    "path": "config/wireless",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  {
+    "path": "files/etc/banner",
+    "sha256": "2f44fe3c44d279cb622b8eb24424abef5273253e7131888790614f1c340b9a56",
+    "bytes": 91
+  },
+  {
+    "path": "files/etc/config/network",
+    "sha256": "1be28d29c8ec7eaf3b3b8516931102d90797baf35fe9a7a0882d797c744a9174",
+    "bytes": 121
+  },
+  {
+    "path": "files/etc/config/wireless",
+    "sha256": "76317be698a90ab3c5c5e399115c1f9c17f619435d3e8a09197ee17711adeeeb",
+    "bytes": 86
+  },
+  {
+    "path": "files/etc/motd",
+    "sha256": "14e286901c879d6e7788f5171c776322a8c7fe9edd8da8e70813ec9b1aee4a9c",
+    "bytes": 113
+  },
+  {
+    "path": "files/etc/uci-defaults/90-wrtmax-branding",
+    "sha256": "ca344a198aef69325f999085f8c7ff659cd786a47278be948b6265fc9dd04d67",
+    "bytes": 58
+  },
+  {
+    "path": "files/usr/share/luci/wrtmax/README",
+    "sha256": "ec86b0f2e58d727f0bf71fd385b23e205424be50d2a2872726a7be425fe845ba",
+    "bytes": 57
+  },
+  {
+    "path": "files/www/luci-static/wrtmax/logo.png",
+    "sha256": "c9c0280a5ec671df67aec5e6efe42ffa8f95dc126ecab8245d734a19a91e66fc",
+    "bytes": 726583
+  },
+  {
+    "path": "package/luci-app-wrtmax/Makefile",
+    "sha256": "2aad9b4243d4d84638ee8110c6d37b298a2d879f858eb0b747ba6038ea7a5dcf",
+    "bytes": 924
+  },
+  {
+    "path": "package/luci-app-wrtmax/files/usr/share/rpcd/acl.d/luci-app-wrtmax.json",
+    "sha256": "700151db78aebf016a5ff53b101bde8c37f20a181005e6036de4d2aedd29d3e8",
+    "bytes": 230
+  },
+  {
+    "path": "package/luci-app-wrtmax/htdocs/luci-static/resources/view/wrtmax/dashboard.js",
+    "sha256": "d435a0c5d17501a04428b58e48dd65ad571a0c4370b0574ff06bd8252e65bb16",
+    "bytes": 464
+  },
+  {
+    "path": "package/luci-app-wrtmax/menu.json",
+    "sha256": "3c05dcd60cf35d6d14bd35f72b74171c605c5a0d2b53f88fecad4095e15790c9",
+    "bytes": 215
+  },
+  {
+    "path": "package/luci-app-wrtmax-appcenter/Makefile",
+    "sha256": "4c843a742840b363f0f8ded9a33036d113ef5282a249f12e9c8ed79d6c08ac22",
+    "bytes": 1017
+  },
+  {
+    "path": "package/luci-app-wrtmax-appcenter/htdocs/luci-static/resources/view/wrtmax/appcenter.js",
+    "sha256": "d435a0c5d17501a04428b58e48dd65ad571a0c4370b0574ff06bd8252e65bb16",
+    "bytes": 464
+  },
+  {
+    "path": "package/luci-app-wrtmax-appcenter/menu.json",
+    "sha256": "f8312ed065d5697518826324c3e8ca2f6e3a7b58317e326ca31a0420bdca36e7",
+    "bytes": 216
+  },
+  {
+    "path": "package/luci-app-wrtmax-cpu/Makefile",
+    "sha256": "c2ff92b8499d20c0f66fbd8cb58b8d721392e06fbba93beb069a8f682dc39c8a",
+    "bytes": 958
+  },
+  {
+    "path": "package/luci-app-wrtmax-cpu/htdocs/luci-static/resources/view/wrtmax/cpu.js",
+    "sha256": "d435a0c5d17501a04428b58e48dd65ad571a0c4370b0574ff06bd8252e65bb16",
+    "bytes": 464
+  },
+  {
+    "path": "package/luci-app-wrtmax-cpu/menu.json",
+    "sha256": "95c2e3b9087c6778dd31641922eea932aeb5fe1d2bed7f9675206f9d15329c2d",
+    "bytes": 211
+  },
+  {
+    "path": "package/luci-app-wrtmax-loopguard/Makefile",
+    "sha256": "96a188884dde19d38cbb3500f830d228974ec3cdddf5883c9a7331fd61567130",
+    "bytes": 1017
+  },
+  {
+    "path": "package/luci-app-wrtmax-loopguard/htdocs/luci-static/resources/view/wrtmax/loopguard.js",
+    "sha256": "d435a0c5d17501a04428b58e48dd65ad571a0c4370b0574ff06bd8252e65bb16",
+    "bytes": 464
+  },
+  {
+    "path": "package/luci-app-wrtmax-loopguard/menu.json",
+    "sha256": "1261659a4f18b1590101d33403e32170e9b95e1156d5ae2b6d1f36706ce957f6",
+    "bytes": 216
+  },
+  {
+    "path": "package/luci-app-wrtmax-quicksetup/Makefile",
+    "sha256": "0289b8dbe2d64b5fa1a6d611fcf26ef7d394249714c65839980a72fc1ff0e4f9",
+    "bytes": 1028
+  },
+  {
+    "path": "package/luci-app-wrtmax-quicksetup/htdocs/luci-static/resources/view/wrtmax/quicksetup.js",
+    "sha256": "d435a0c5d17501a04428b58e48dd65ad571a0c4370b0574ff06bd8252e65bb16",
+    "bytes": 464
+  },
+  {
+    "path": "package/luci-app-wrtmax-quicksetup/menu.json",
+    "sha256": "b7ee7d26bd41c050e82190d0a34a40d3f7e4055e5c0d35cf1edecb06c1dc24e8",
+    "bytes": 218
+  },
+  {
+    "path": "package/luci-app-wrtmax-spectrum/Makefile",
+    "sha256": "a7d2ae497a3d5c27dd93d4a2f36ca3f4f2b0fcba7cdfef80ce13a309e5d3a423",
+    "bytes": 1012
+  },
+  {
+    "path": "package/luci-app-wrtmax-spectrum/htdocs/luci-static/resources/view/wrtmax/spectrum.js",
+    "sha256": "d435a0c5d17501a04428b58e48dd65ad571a0c4370b0574ff06bd8252e65bb16",
+    "bytes": 464
+  },
+  {
+    "path": "package/luci-app-wrtmax-spectrum/menu.json",
+    "sha256": "af06121797bf9dc469e002fc16078c0c8226b612d047ede9a306be1b35bfbddc",
+    "bytes": 220
+  },
+  {
+    "path": "package/luci-theme-wrtmax/Makefile",
+    "sha256": "09163ad6d8091b8cf1c5ec66e8657ff4c56bfc8ab0b58e10c203a21326a3bb36",
+    "bytes": 528
+  },
+  {
+    "path": "package/luci-theme-wrtmax/htdocs/luci-static/wrtmax/logo.png",
+    "sha256": "c9c0280a5ec671df67aec5e6efe42ffa8f95dc126ecab8245d734a19a91e66fc",
+    "bytes": 726583
+  },
+  {
+    "path": "package/luci-theme-wrtmax/htdocs/luci-static/wrtmax/wrtmax.css",
+    "sha256": "118902a9bad64061612f90b2020d0bc0cdca522620402955bcc2426077e36f5c",
+    "bytes": 677
+  },
+  {
+    "path": "package/wrtmax-core/Makefile",
+    "sha256": "91ea16e0f9069dd4f3b057921cd6256ad537eb82dc6ab62e8aadad589916f0a9",
+    "bytes": 675
+  },
+  {
+    "path": "package/wrtmax-core/src/wrtmax-rpc.json",
+    "sha256": "5f3008281789e5c77f6aa3e1d0b35bc3b9000579a53fc6fa96224f28eac3c721",
+    "bytes": 156
+  },
+  {
+    "path": "package/wrtmax-core/src/wrtmax-status",
+    "sha256": "667f25db4ddecff7d9d7249b5c57418e2dae7b8e4f8c134287115a4de5f3cd20",
+    "bytes": 161
+  },
+  {
+    "path": "package/wrtmax-cpumonitor/Makefile",
+    "sha256": "d2a9a18cfb73dc1af4527dc51bdb5ea194a7ff57d7f0ec0c255f053700fa1cd5",
+    "bytes": 566
+  },
+  {
+    "path": "package/wrtmax-cpumonitor/src/wrtmax-cpu",
+    "sha256": "1373b4e6397af89e6c3cf7016e43af06ff3a3646b92f6bb7a10ef1c75e42cea3",
+    "bytes": 349
+  },
+  {
+    "path": "package/wrtmax-loopguard/Makefile",
+    "sha256": "1707065a155b1ffcc95590f94449f8cdb864d71e63fa4c17797926f6cc9052d9",
+    "bytes": 577
+  },
+  {
+    "path": "package/wrtmax-loopguard/src/wrtmax-loopguard",
+    "sha256": "3d6a49102e4ddf3e9d07d17e4d0de8cb9c35f33405b5e9676c9536d83e1a9699",
+    "bytes": 227
+  },
+  {
+    "path": "package/wrtmax-vlan/Makefile",
+    "sha256": "84a69139076c2e272b8bb61cb7945cf15b9d8d58e5bd13b221bbbd683839d77c",
+    "bytes": 546
+  },
+  {
+    "path": "package/wrtmax-vlan/src/wrtmax-vlan",
+    "sha256": "fbedea9c612ca46e1670c2c9439228c2fcb85e983f1e5e46deeb8dd5b51043bd",
+    "bytes": 1522
+  },
+  {
+    "path": "scripts/build.sh",
+    "sha256": "785935f883dc97a27d5d6d939c7e0042fb7170f47d199e9bc524c58dda16b30a",
+    "bytes": 382
+  },
+  {
+    "path": "scripts/prepare.sh",
+    "sha256": "aa5c13e99570c0d8309a1b504a693ac07f90f6d807ca36718605aecea2761e6c",
+    "bytes": 616
+  },
+  {
+    "path": "scripts/validate-network.sh",
+    "sha256": "c34bc904254225f3b72614044dbb91f026e1b69a8a6f99a1ef07c45d279f5f28",
+    "bytes": 286
+  },
+  {
+    "path": "scripts/validate-packages.sh",
+    "sha256": "9c7dc591f12ff4dd094e338e3fca0d59901289d458c8ab3128657c9537040df7",
+    "bytes": 371
+  },
+  {
+    "path": "scripts/validate.sh",
+    "sha256": "7bb5bdb6a6ee439aa9ddb820a5b68c577357ec70fc6fa211edbc7f3f2d45bb88",
+    "bytes": 504
+  },
+  {
+    "path": "scripts/verify-config.sh",
+    "sha256": "525982c569476ae542e9ca105a7bb18322b4f0d7da2b42fcf80b74ce98defca5",
+    "bytes": 623
+  },
+  {
+    "path": "scripts/verify-hardware.sh",
+    "sha256": "2b1a6c092f8842fd2672705f8fc3d97824a562b66ce6dbe3703d605bd9e3eed1",
+    "bytes": 874
+  }
+]

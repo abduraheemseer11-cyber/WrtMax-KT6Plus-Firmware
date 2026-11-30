@@ -1,0 +1,15 @@
+{
+  "admin": {
+    "action": {
+      "type": "view",
+      "path": "wrtmax/loopguard"
+    },
+    "depends": {
+      "acl": [
+        "luci-base"
+      ]
+    },
+    "title": "WrtMax Loop Guard",
+    "order": 10
+  }
+}

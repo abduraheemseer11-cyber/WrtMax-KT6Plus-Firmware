@@ -1,0 +1,30 @@
+#!/bin/sh
+# Conservative VLAN helper: validates ID and snapshots UCI before modifying.
+set -eu
+[ "$(id -u)" -eq 0 ] || { echo 'must run as root' >&2; exit 1; }
+[ "$#" -eq 2 ] || { echo "usage: $0 apply|remove VLAN_ID" >&2; exit 2; }
+action=$1; vid=$2
+case "$vid" in ''|*[!0-9]*) echo 'VLAN ID must be numeric' >&2; exit 2;; esac
+[ "$vid" -ge 1 ] && [ "$vid" -le 4094 ] || { echo 'VLAN ID must be 1..4094' >&2; exit 2; }
+[ "$action" = apply ] || [ "$action" = remove ] || { echo 'invalid action' >&2; exit 2; }
+command -v uci >/dev/null 2>&1 || exit 1
+mkdir -p /etc/wrtmax/backups
+stamp=$(date +%Y%m%d%H%M%S)
+cp -p /etc/config/network "/etc/wrtmax/backups/network.$stamp"
+if [ "$action" = remove ]; then
+  uci -q delete "network.Pro$vid" || true
+  uci -q delete "network.VLAN$vid" || true
+  uci commit network
+  exit 0
+fi
+# This helper deliberately does not create bridge ports or guess DSA/swconfig topology.
+# Administrator must supply and validate the physical tagged device in board-specific config.
+[ -r /etc/wrtmax/vlan-device ] || { echo 'missing /etc/wrtmax/vlan-device; refusing to guess hardware VLAN topology' >&2; exit 3; }
+dev=$(cat /etc/wrtmax/vlan-device)
+case "$dev" in *[!a-zA-Z0-9_.-]*|'') echo 'invalid VLAN device name' >&2; exit 2;; esac
+ip link show "$dev" >/dev/null 2>&1 || { echo "device $dev does not exist" >&2; exit 3; }
+uci -q delete "network.VLAN$vid" || true
+uci set "network.VLAN$vid=interface"
+uci set "network.VLAN$vid.proto=none"
+uci set "network.VLAN$vid.device=$dev"
+uci commit network

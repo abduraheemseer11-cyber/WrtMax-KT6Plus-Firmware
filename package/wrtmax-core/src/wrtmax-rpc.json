@@ -1,0 +1,1 @@
+{"wrtmax":{"status":{"description":"Read WrtMax local status","read":{"ubus":["system","board"],"file":["/proc/meminfo","/proc/uptime","/proc/loadavg"]}}}}

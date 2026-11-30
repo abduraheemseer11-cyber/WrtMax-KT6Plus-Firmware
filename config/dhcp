@@ -1,0 +1,9 @@
+config dnsmasq 'main'
+        option domainneeded '1'
+        option boguspriv '1'
+        option noresolv '1'
+        option port '0'
+
+config dhcp 'lan'
+        option interface 'lan'
+        option ignore '1'

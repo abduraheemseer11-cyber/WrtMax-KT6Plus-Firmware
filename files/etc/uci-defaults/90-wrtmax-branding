@@ -1,0 +1,3 @@
+#!/bin/sh
+[ -d /www/luci-static/wrtmax ] || exit 0
+exit 0

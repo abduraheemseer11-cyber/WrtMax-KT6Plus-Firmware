@@ -1,0 +1,2 @@
+# Deliberately not populated: the KT-6Plus switch/DSA map is not verified.
+# Do not deploy a guessed bridge/VLAN layout.
